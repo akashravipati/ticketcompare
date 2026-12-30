@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Local database & cache
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Playwright & screenshots (keep curated docs screenshots if desired)
+test-results/
+playwright-report/
+.DS_Store
+*.tsbuildinfo
